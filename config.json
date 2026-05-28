@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cacheeecrypt",
+        "uuid": 31364456,
+        "checksum": "sf2v5"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "production"
+    }
+}
